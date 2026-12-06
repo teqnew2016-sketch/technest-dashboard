@@ -1,1 +1,243 @@
-{}
+{
+ "updated": "2026-12-06T12:22:35.153Z",
+ "updated_gaza": "2026-12-06 14:22",
+ "totals": {
+  "sent": 1447,
+  "auto": 231,
+  "recipients": 1114,
+  "domains": 795,
+  "bounces": 22,
+  "replies": 27
+ },
+ "today": {
+  "date": "2026-12-06",
+  "auto_new": 132,
+  "auto_followup": 99,
+  "manual": 1,
+  "bounces": 7,
+  "replies": 1,
+  "last24h": 241
+ },
+ "queue": {
+  "followups": 0,
+  "news": 629,
+  "needsApproval": 17,
+  "needsReview": 12
+ },
+ "limits": {
+  "mailbox_24h": 1000,
+  "reserve": 20
+ },
+ "daily": [
+  {
+   "date": "2026-11-16",
+   "auto_new": 0,
+   "auto_followup": 0,
+   "manual": 0,
+   "bounces": 0,
+   "replies": 0
+  },
+  {
+   "date": "2026-11-17",
+   "auto_new": 0,
+   "auto_followup": 0,
+   "manual": 0,
+   "bounces": 0,
+   "replies": 0
+  },
+  {
+   "date": "2026-11-18",
+   "auto_new": 0,
+   "auto_followup": 0,
+   "manual": 1,
+   "bounces": 0,
+   "replies": 0
+  },
+  {
+   "date": "2026-11-19",
+   "auto_new": 0,
+   "auto_followup": 0,
+   "manual": 0,
+   "bounces": 0,
+   "replies": 0
+  },
+  {
+   "date": "2026-11-20",
+   "auto_new": 0,
+   "auto_followup": 0,
+   "manual": 0,
+   "bounces": 0,
+   "replies": 2
+  },
+  {
+   "date": "2026-11-21",
+   "auto_new": 0,
+   "auto_followup": 0,
+   "manual": 0,
+   "bounces": 0,
+   "replies": 0
+  },
+  {
+   "date": "2026-11-22",
+   "auto_new": 0,
+   "auto_followup": 0,
+   "manual": 2,
+   "bounces": 0,
+   "replies": 1
+  },
+  {
+   "date": "2026-11-23",
+   "auto_new": 0,
+   "auto_followup": 0,
+   "manual": 14,
+   "bounces": 0,
+   "replies": 1
+  },
+  {
+   "date": "2026-11-24",
+   "auto_new": 0,
+   "auto_followup": 0,
+   "manual": 90,
+   "bounces": 6,
+   "replies": 2
+  },
+  {
+   "date": "2026-11-25",
+   "auto_new": 0,
+   "auto_followup": 0,
+   "manual": 0,
+   "bounces": 1,
+   "replies": 1
+  },
+  {
+   "date": "2026-11-26",
+   "auto_new": 0,
+   "auto_followup": 0,
+   "manual": 1,
+   "bounces": 0,
+   "replies": 1
+  },
+  {
+   "date": "2026-11-27",
+   "auto_new": 0,
+   "auto_followup": 0,
+   "manual": 9,
+   "bounces": 1,
+   "replies": 1
+  },
+  {
+   "date": "2026-11-28",
+   "auto_new": 0,
+   "auto_followup": 0,
+   "manual": 23,
+   "bounces": 0,
+   "replies": 1
+  },
+  {
+   "date": "2026-11-29",
+   "auto_new": 0,
+   "auto_followup": 0,
+   "manual": 81,
+   "bounces": 5,
+   "replies": 2
+  },
+  {
+   "date": "2026-11-30",
+   "auto_new": 0,
+   "auto_followup": 0,
+   "manual": 4,
+   "bounces": 0,
+   "replies": 6
+  },
+  {
+   "date": "2026-12-01",
+   "auto_new": 0,
+   "auto_followup": 0,
+   "manual": 52,
+   "bounces": 1,
+   "replies": 4
+  },
+  {
+   "date": "2026-12-02",
+   "auto_new": 0,
+   "auto_followup": 0,
+   "manual": 1,
+   "bounces": 1,
+   "replies": 0
+  },
+  {
+   "date": "2026-12-03",
+   "auto_new": 0,
+   "auto_followup": 0,
+   "manual": 3,
+   "bounces": 0,
+   "replies": 2
+  },
+  {
+   "date": "2026-12-04",
+   "auto_new": 0,
+   "auto_followup": 0,
+   "manual": 1,
+   "bounces": 0,
+   "replies": 2
+  },
+  {
+   "date": "2026-12-05",
+   "auto_new": 0,
+   "auto_followup": 0,
+   "manual": 6,
+   "bounces": 0,
+   "replies": 0
+  },
+  {
+   "date": "2026-12-06",
+   "auto_new": 132,
+   "auto_followup": 99,
+   "manual": 1,
+   "bounces": 7,
+   "replies": 1
+  }
+ ],
+ "monthly": [
+  {
+   "month": "2026-08",
+   "auto_new": 0,
+   "auto_followup": 0,
+   "manual": 3,
+   "bounces": 0,
+   "replies": 0
+  },
+  {
+   "month": "2026-09",
+   "auto_new": 0,
+   "auto_followup": 0,
+   "manual": 330,
+   "bounces": 0,
+   "replies": 0
+  },
+  {
+   "month": "2026-10",
+   "auto_new": 0,
+   "auto_followup": 0,
+   "manual": 564,
+   "bounces": 0,
+   "replies": 0
+  },
+  {
+   "month": "2026-11",
+   "auto_new": 0,
+   "auto_followup": 0,
+   "manual": 255,
+   "bounces": 13,
+   "replies": 18
+  },
+  {
+   "month": "2026-12",
+   "auto_new": 132,
+   "auto_followup": 99,
+   "manual": 64,
+   "bounces": 9,
+   "replies": 9
+  }
+ ]
+}
