@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T11:11:18.616Z",
- "updated_gaza": "2026-12-07 13:11",
+ "updated": "2026-12-07T11:37:43.195Z",
+ "updated_gaza": "2026-12-07 13:37",
  "totals": {
   "sent": 2076,
   "auto": 860,
@@ -16,7 +16,7 @@
   "manual": 0,
   "bounces": 1,
   "replies": 7,
-  "last24h": 814
+  "last24h": 750
  },
  "queue": {
   "followups": 0,
