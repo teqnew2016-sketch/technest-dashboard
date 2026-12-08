@@ -1,28 +1,28 @@
 {
- "updated": "2026-12-08T22:30:31.220Z",
- "updated_gaza": "2026-12-09 00:30",
+ "updated": "2026-12-08T22:58:10.179Z",
+ "updated_gaza": "2026-12-09 00:58",
  "totals": {
-  "sent": 2076,
-  "auto": 860,
-  "recipients": 1743,
-  "domains": 1387,
+  "sent": 2079,
+  "auto": 863,
+  "recipients": 1746,
+  "domains": 1390,
   "bounces": 53,
-  "replies": 68
+  "replies": 69
  },
  "today": {
   "date": "2026-12-09",
-  "auto_new": 0,
+  "auto_new": 3,
   "auto_followup": 0,
   "manual": 0,
   "bounces": 0,
-  "replies": 0,
-  "last24h": 2
+  "replies": 1,
+  "last24h": 5
  },
  "queue": {
   "followups": 0,
-  "news": 0,
+  "news": 9,
   "needsApproval": 17,
-  "needsReview": 12
+  "needsReview": 0
  },
  "limits": {
   "mailbox_24h": 1000,
@@ -191,11 +191,11 @@
   },
   {
    "date": "2026-12-09",
-   "auto_new": 0,
+   "auto_new": 3,
    "auto_followup": 0,
    "manual": 0,
    "bounces": 0,
-   "replies": 0
+   "replies": 1
   }
  ],
  "monthly": [
@@ -233,11 +233,11 @@
   },
   {
    "month": "2026-12",
-   "auto_new": 761,
+   "auto_new": 764,
    "auto_followup": 99,
    "manual": 64,
    "bounces": 40,
-   "replies": 50
+   "replies": 51
   }
  ]
 }
