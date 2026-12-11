@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-11T04:10:31.465Z",
- "updated_gaza": "2026-12-11 06:10",
+ "updated": "2026-12-11T06:13:39.385Z",
+ "updated_gaza": "2026-12-11 08:13",
  "totals": {
-  "sent": 2097,
+  "sent": 2098,
   "auto": 879,
   "recipients": 1763,
   "domains": 1405,
   "bounces": 53,
-  "replies": 79
+  "replies": 80
  },
  "today": {
   "date": "2026-12-11",
   "auto_new": 0,
   "auto_followup": 0,
-  "manual": 0,
+  "manual": 1,
   "bounces": 0,
-  "replies": 0,
-  "last24h": 5
+  "replies": 1,
+  "last24h": 6
  },
  "queue": {
   "followups": 0,
@@ -193,9 +193,9 @@
    "date": "2026-12-11",
    "auto_new": 0,
    "auto_followup": 0,
-   "manual": 0,
+   "manual": 1,
    "bounces": 0,
-   "replies": 0
+   "replies": 1
   }
  ],
  "monthly": [
@@ -235,9 +235,9 @@
    "month": "2026-12",
    "auto_new": 780,
    "auto_followup": 99,
-   "manual": 66,
+   "manual": 67,
    "bounces": 40,
-   "replies": 61
+   "replies": 62
   }
  ]
 }
