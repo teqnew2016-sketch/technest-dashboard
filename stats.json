@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14T21:59:39.154Z",
- "updated_gaza": "2026-12-14 23:59",
+ "updated": "2026-12-14T23:17:33.779Z",
+ "updated_gaza": "2026-12-15 01:17",
  "totals": {
   "sent": 2107,
   "auto": 879,
@@ -10,12 +10,12 @@
   "replies": 88
  },
  "today": {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "auto_new": 0,
   "auto_followup": 0,
-  "manual": 1,
+  "manual": 0,
   "bounces": 0,
-  "replies": 1,
+  "replies": 0,
   "last24h": 2
  },
  "queue": {
@@ -29,14 +29,6 @@
   "reserve": 20
  },
  "daily": [
-  {
-   "date": "2026-11-24",
-   "auto_new": 0,
-   "auto_followup": 0,
-   "manual": 90,
-   "bounces": 6,
-   "replies": 2
-  },
   {
    "date": "2026-11-25",
    "auto_new": 0,
@@ -196,6 +188,14 @@
    "manual": 1,
    "bounces": 0,
    "replies": 1
+  },
+  {
+   "date": "2026-12-15",
+   "auto_new": 0,
+   "auto_followup": 0,
+   "manual": 0,
+   "bounces": 0,
+   "replies": 0
   }
  ],
  "monthly": [
