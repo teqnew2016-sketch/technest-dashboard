@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-15T04:09:24.993Z",
- "updated_gaza": "2026-12-15 06:09",
+ "updated": "2026-12-15T06:18:01.266Z",
+ "updated_gaza": "2026-12-15 08:18",
  "totals": {
-  "sent": 2107,
+  "sent": 2108,
   "auto": 879,
   "recipients": 1765,
   "domains": 1406,
@@ -13,7 +13,7 @@
   "date": "2026-12-15",
   "auto_new": 0,
   "auto_followup": 0,
-  "manual": 0,
+  "manual": 1,
   "bounces": 0,
   "replies": 0,
   "last24h": 2
@@ -193,7 +193,7 @@
    "date": "2026-12-15",
    "auto_new": 0,
    "auto_followup": 0,
-   "manual": 0,
+   "manual": 1,
    "bounces": 0,
    "replies": 0
   }
@@ -235,7 +235,7 @@
    "month": "2026-12",
    "auto_new": 780,
    "auto_followup": 99,
-   "manual": 76,
+   "manual": 77,
    "bounces": 40,
    "replies": 70
   }
