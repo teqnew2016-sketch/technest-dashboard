@@ -12,59 +12,59 @@
   "checked": 6
  },
  "research": {
-  "at": 1797797045433,
+  "at": 1797799714911,
   "evidence": {
    "reviewed": 6,
    "checkTerms": 0,
    "checkLocation": 8,
    "checkChannel": 4,
-   "insufficient": 27,
+   "insufficient": 30,
    "unreadable": 2,
    "restricted": 1,
    "waiting": 0
   },
   "widened": {
-   "total": 99,
-   "checked": 99,
+   "total": 104,
+   "checked": 104,
    "found": 1,
-   "unreadable": 10
+   "unreadable": 11
   },
-  "lastAuto": 1797797045433,
-  "runs": 26,
+  "lastAuto": 1797799714911,
+  "runs": 27,
   "delivered": 35,
   "scheduled": true,
   "current": true,
-  "total": 502,
-  "added": 350,
-  "priority": 42,
+  "total": 517,
+  "added": 365,
+  "priority": 45,
   "eligible": 1,
   "confirmed": 0,
   "all": {
-   "protected": 63,
+   "protected": 64,
    "known": 14,
-   "origin": 11,
-   "grant": 151,
+   "origin": 12,
+   "grant": 154,
    "form": 40,
    "outreach": 50,
    "identity": 3,
-   "location": 99,
-   "channel": 13,
+   "location": 104,
+   "channel": 15,
    "source": 2,
-   "manual": 56,
+   "manual": 59,
    "verified": 0
   },
   "today": {
-   "protected": 29,
+   "protected": 30,
    "known": 10,
-   "origin": 8,
-   "grant": 128,
+   "origin": 9,
+   "grant": 131,
    "form": 24,
    "outreach": 25,
    "identity": 3,
-   "location": 74,
-   "channel": 10,
+   "location": 79,
+   "channel": 12,
    "source": 1,
-   "manual": 38,
+   "manual": 41,
    "verified": 0
   }
  },
@@ -77,8 +77,8 @@
   },
   "calls": 0
  },
- "updated": "2026-12-20T20:04:49.550Z",
- "updated_gaza": "2026-12-20 22:04",
+ "updated": "2026-12-20T20:49:13.109Z",
+ "updated_gaza": "2026-12-20 22:49",
  "totals": {
   "sent": 2242,
   "auto": 931,
@@ -94,7 +94,7 @@
   "manual": 77,
   "bounces": 6,
   "replies": 5,
-  "last24h": 118
+  "last24h": 117
  },
  "queue": {
   "followups": 0,
