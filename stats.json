@@ -6,7 +6,7 @@
   "checked": 3
  },
  "research": {
-  "at": 1797764007087,
+  "at": 1797765077631,
   "evidence": {
    "reviewed": 7,
    "checkTerms": 0,
@@ -19,17 +19,17 @@
   },
   "widened": {
    "total": 76,
-   "checked": 64,
+   "checked": 76,
    "found": 1,
-   "unreadable": 7
+   "unreadable": 8
   },
-  "lastAuto": 1797764007087,
-  "runs": 3,
+  "lastAuto": 1797765077631,
+  "runs": 4,
   "delivered": 3,
   "scheduled": true,
   "current": true,
-  "total": 360,
-  "added": 208,
+  "total": 362,
+  "added": 210,
   "priority": 35,
   "eligible": 0,
   "confirmed": 0,
@@ -37,8 +37,8 @@
    "protected": 47,
    "known": 11,
    "origin": 7,
-   "grant": 94,
-   "form": 30,
+   "grant": 95,
+   "form": 31,
    "outreach": 36,
    "identity": 1,
    "location": 83,
@@ -51,8 +51,8 @@
    "protected": 15,
    "known": 7,
    "origin": 4,
-   "grant": 71,
-   "form": 13,
+   "grant": 72,
+   "form": 14,
    "outreach": 11,
    "identity": 1,
    "location": 56,
@@ -71,8 +71,8 @@
   },
   "calls": 0
  },
- "updated": "2026-12-20T11:02:15.012Z",
- "updated_gaza": "2026-12-20 13:02",
+ "updated": "2026-12-20T11:11:55.703Z",
+ "updated_gaza": "2026-12-20 13:11",
  "totals": {
   "sent": 2207,
   "auto": 899,
