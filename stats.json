@@ -6,10 +6,10 @@
   "bounced": 2
  },
  "notices": {
-  "matched": 3,
+  "matched": 4,
   "possible": 0,
   "unknown": 0,
-  "checked": 5
+  "checked": 6
  },
  "research": {
   "at": 1797786626210,
@@ -77,14 +77,14 @@
   },
   "calls": 0
  },
- "updated": "2026-12-20T17:11:12.224Z",
- "updated_gaza": "2026-12-20 19:11",
+ "updated": "2026-12-20T17:28:41.103Z",
+ "updated_gaza": "2026-12-20 19:28",
  "totals": {
   "sent": 2236,
   "auto": 928,
   "recipients": 1865,
   "domains": 1500,
-  "bounces": 58,
+  "bounces": 59,
   "replies": 97
  },
  "today": {
@@ -92,7 +92,7 @@
   "auto_new": 37,
   "auto_followup": 0,
   "manual": 74,
-  "bounces": 5,
+  "bounces": 6,
   "replies": 4,
   "last24h": 117
  },
@@ -272,7 +272,7 @@
    "auto_new": 37,
    "auto_followup": 0,
    "manual": 74,
-   "bounces": 5,
+   "bounces": 6,
    "replies": 4
   }
  ],
@@ -314,7 +314,7 @@
    "auto_new": 829,
    "auto_followup": 99,
    "manual": 156,
-   "bounces": 45,
+   "bounces": 46,
    "replies": 79
   }
  ]
