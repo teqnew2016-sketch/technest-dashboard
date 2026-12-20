@@ -1,6 +1,6 @@
 {
  "research": {
-  "at": 1797761288536,
+  "at": 1797761696363,
   "evidence": {
    "reviewed": 7,
    "checkTerms": 0,
@@ -10,6 +10,12 @@
    "unreadable": 3,
    "restricted": 0,
    "waiting": 0
+  },
+  "widened": {
+   "total": 73,
+   "checked": 16,
+   "found": 0,
+   "unreadable": 1
   },
   "lastAuto": null,
   "runs": 0,
@@ -28,7 +34,8 @@
    "grant": 87,
    "form": 30,
    "outreach": 35,
-   "identity": 81,
+   "identity": 1,
+   "location": 80,
    "channel": 5,
    "source": 0,
    "manual": 41,
@@ -41,7 +48,8 @@
    "grant": 64,
    "form": 13,
    "outreach": 10,
-   "identity": 54,
+   "identity": 1,
+   "location": 53,
    "channel": 3,
    "source": 0,
    "manual": 22,
@@ -57,8 +65,8 @@
   },
   "calls": 0
  },
- "updated": "2026-12-20T10:08:54.073Z",
- "updated_gaza": "2026-12-20 12:08",
+ "updated": "2026-12-20T10:15:39.096Z",
+ "updated_gaza": "2026-12-20 12:15",
  "totals": {
   "sent": 2204,
   "auto": 896,
