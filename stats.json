@@ -77,8 +77,8 @@
   },
   "calls": 0
  },
- "updated": "2026-12-20T18:40:45.641Z",
- "updated_gaza": "2026-12-20 20:40",
+ "updated": "2026-12-20T18:44:20.749Z",
+ "updated_gaza": "2026-12-20 20:44",
  "totals": {
   "sent": 2242,
   "auto": 931,
@@ -94,7 +94,7 @@
   "manual": 77,
   "bounces": 6,
   "replies": 5,
-  "last24h": 121
+  "last24h": 119
  },
  "queue": {
   "followups": 0,
