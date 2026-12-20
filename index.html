@@ -73,6 +73,11 @@ svg text{font:13px "IBM Plex Sans Arabic",Tahoma,sans-serif;fill:var(--mute);pai
   <h1 id="title">تك نست · البحث والإرسال</h1>
   <p class="lede"><span class="live"></span><span id="stamp">جارٍ تحميل آخر الأرقام…</span></p>
   <div class="kpis" id="kpis"></div>
+  <div id="target49" hidden>
+   <h2>هدف ٢٠ ديسمبر · الإرسالات الجديدة بعد طلب المئة</h2>
+   <p class="note" id="targetText49"></p>
+   <progress id="progress49" aria-label="الإرسال الجديد المؤكد" max="100" value="0" style="width:100%;height:14px;accent-color:#146b5a"></progress>
+  </div>
   <div id="pipe">
    <div class="flowhead"><h2>من البحث إلى المراجعة</h2>
    <select aria-label="نطاق نتائج البحث" id="scope"><option value="today">إضافات اليوم</option><option value="all">كل الوارد</option></select></div>
@@ -205,6 +210,12 @@ function showResearch(st){
 }
 const render=st=>{
  showResearch(st)
+ const goal=st.newTarget
+ document.getElementById("target49").hidden=!goal
+ if(goal){
+  document.getElementById("progress49").value=goal.confirmed
+  document.getElementById("targetText49").textContent=fmt(goal.confirmed)+' من '+fmt(goal.target)+' جهات جديدة مطابقة للمرسلة · المتبقي '+fmt(goal.remaining)+' · ارتداد مؤكد من هذه الدفعة '+fmt(goal.bounced)+' · تُستبعد الرسائل الثماني السابقة والمتابعات.'
+ }
  S=st;const t=st.today,q=st.queue,auto=t.auto_new+t.auto_followup,left=q.followups+q.news;
  const available=st.research?.current && !st.research.scheduled ? st.research.eligible : 0;
  document.getElementById("title").textContent='إرسالات اليوم الآلية · '+fmt(auto)+(available?' — مؤهل للشراكة في الاختبار الأخير · '+fmt(available):left?' — بانتظار الإرسال العام · '+fmt(left):' — الطابور العام فارغ');
