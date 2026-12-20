@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>إرسالات TechNest الحيّة</title>
+<title>تك نست · متابعة البحث والإرسال</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -46,14 +46,33 @@ svg text{font:13px "IBM Plex Sans Arabic",Tahoma,sans-serif;fill:var(--mute);pai
 .alt{background:var(--panel)}
 .empty{padding:24px;border:1px dashed var(--rule);color:var(--mute)}
 @media(max-width:600px){.row{grid-template-columns:7.8em minmax(0,1fr) 3.6em}}
+
+#pipe{padding:18px 0;margin:18px 0 28px;border-block:1px solid var(--rule)}
+#pipe h2{margin:0}
+.flowhead{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+#scope{font:inherit;color:var(--ink);background:var(--panel);border:1px solid var(--rule);padding:6px 12px;border-radius:8px}
+#issue{border-inline-start:4px solid var(--claret);padding:6px 12px;background:var(--panel);margin:14px 0}
+#pipe .row{padding:4px 0;font-size:15px}
+#pipe [hidden]{display:none}
+#probe{font-size:14px;color:var(--mute)}
 </style>
 </head>
 <body>
 <header class="band">
  <div class="wrap">
-  <h1 id="title">لوحة إرسالات حملة TechNest</h1>
+  <h1 id="title">تك نست · البحث والإرسال</h1>
   <p class="lede"><span class="live"></span><span id="stamp">جارٍ تحميل آخر الأرقام…</span></p>
   <div class="kpis" id="kpis"></div>
+  <div id="pipe">
+   <div class="flowhead"><h2>من البحث إلى المراجعة</h2>
+   <select aria-label="نطاق نتائج البحث" id="scope"><option value="today">إضافات اليوم</option><option value="all">كل الوارد</option></select></div>
+   <p id="probe" role="status">بانتظار بيانات دورة البحث</p>
+   <div id="details" hidden>
+    <div class="cols"><div id="routes"></div><div id="blocks"></div></div>
+    <p id="issue"></p>
+    <p class="note">كل صف بحث يظهر مرة واحدة حسب أول سبب حاسم. أعداد الإرسال في الأعلى تشمل كل مسارات الحملة، وقد تخص جهات جُمعت في أيام سابقة. المنح والنماذج تحتاج مراجعة مستقلة.</p>
+   </div>
+  </div>
   <p class="legend"><span><i style="background:var(--teal)"></i>إرسال يدوي</span><span><i style="background:var(--claret)"></i>المُرسل الآلي</span></p>
   <div class="fig" id="daily"><svg id="dsvg" role="img" aria-label="رسائل مرسلة يومياً في آخر ثلاثة أسابيع"></svg><div class="tip" id="tip"></div></div>
  </div>
@@ -128,7 +147,28 @@ s.addEventListener("pointermove",e=>{
 });
 s.addEventListener("pointerleave",()=>{tip.style.opacity=0;});
 
+function showResearch(st){
+ const el=id=>document.getElementById(id),r=st.research
+ el('details').hidden=true
+ if(!r){el('probe').textContent='تعذّر تحميل فحص البحث. أرقام البريد مستقلة عنه.';return}
+ const stale=Date.now()-r.at>3600000
+ const stamp=new Date(r.at).toLocaleString('ar-EG',{timeZone:'Asia/Gaza',dateStyle:'short',timeStyle:'short'})
+ const scope=el('scope')
+ if(!r.current)scope.value='all'
+ scope.options[0].disabled=!r.current
+ scope.onchange=()=>showResearch(st)
+ const all=scope.value==='all', data=all?r.all:r.today, total=all?r.total:r.added
+ el('probe').textContent=(stale?'تأخّر تحديث البحث · ':'')+stamp+' بتوقيت غزة · '+(r.scheduled?'فحص مجدول':'اختبار دون إرسال')+' · '+fmt(total)+' صفًا من أصل '+fmt(r.total)
+ const list=items=>items.map(([key,title])=>[title,data[key]])
+ const a=list([['grant','منح'],['form','نماذج'],['outreach','نشر وتواصل عام'],['manual','مراجعة الشراكة'],['verified','استوفى فحص المصدر']])
+ const b=list([['protected','استبعاد أو حجز'],['known','سابق أو مكرر'],['origin','مراجعة رابط المصدر'],['identity','الهوية أو نطاق العمل'],['channel','قناة غير مؤكدة'],['source','تعذّرت القراءة']])
+ const max=Math.max(1,...a.concat(b).map(x=>x[1]))
+ rows('routes',a,max);rows('blocks',b,max,'c')
+ el('issue').textContent='كل الوارد · '+fmt(r.priority)+' أولوية للمراجعة مرتبطة بغزة أو فلسطين. آخر فحص للشراكات وجد '+fmt(r.eligible)+' مؤهلة بعد مطابقة السجلات والبريد.'+(r.scheduled?' تأكد إرسال '+fmt(r.confirmed)+' في هذه الدورة.':' الاختبار لا يرسل رسائل.')
+ el('details').hidden=false
+}
 const render=st=>{
+ showResearch(st)
  S=st;const t=st.today,q=st.queue,auto=t.auto_new+t.auto_followup,left=q.followups+q.news;
  document.getElementById("title").textContent=left>0?`أرسل النظام ${fmt(auto)} رسالة اليوم، وبقي ${fmt(left)} في الطابور`:`أرسل النظام ${fmt(auto)} رسالة اليوم، والطابور الآلي فارغ`;
  document.getElementById("stamp").textContent=`آخر تحديث ${st.updated_gaza} بتوقيت غزة · يتحدث كل ساعة`;
@@ -146,7 +186,7 @@ const render=st=>{
  draw();
 };
 const load=()=>fetch("stats.json?t="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json();}).then(st=>{if(!st.updated)throw new Error("empty");render(st);}).catch(()=>{if(!S){document.getElementById("stamp").textContent="لم تصل الأرقام الأولى بعد. تُحدَّث اللوحة كل ساعة.";document.getElementById("kpis").innerHTML='<div class="empty">بانتظار أول تحديث من صندوق البريد.</div>';}});
-load();setInterval(load,5*60e3);
+load();setInterval(load,60e3);
 }
 </script>
 </body>
