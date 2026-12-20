@@ -1,8 +1,8 @@
 {
  "newTarget": {
   "target": 100,
-  "confirmed": 19,
-  "remaining": 81,
+  "confirmed": 22,
+  "remaining": 78,
   "bounced": 1
  },
  "notices": {
@@ -12,7 +12,7 @@
   "checked": 4
  },
  "research": {
-  "at": 1797778744794,
+  "at": 1797778857041,
   "evidence": {
    "reviewed": 6,
    "checkTerms": 0,
@@ -24,30 +24,30 @@
    "waiting": 0
   },
   "widened": {
-   "total": 85,
-   "checked": 85,
+   "total": 86,
+   "checked": 86,
    "found": 1,
    "unreadable": 9
   },
-  "lastAuto": 1797777894158,
-  "runs": 13,
-  "delivered": 22,
-  "scheduled": false,
+  "lastAuto": 1797778857041,
+  "runs": 14,
+  "delivered": 25,
+  "scheduled": true,
   "current": true,
-  "total": 422,
-  "added": 270,
+  "total": 425,
+  "added": 273,
   "priority": 31,
   "eligible": 3,
-  "confirmed": 0,
+  "confirmed": 3,
   "all": {
    "protected": 56,
-   "known": 11,
+   "known": 12,
    "origin": 10,
-   "grant": 124,
+   "grant": 125,
    "form": 36,
    "outreach": 41,
    "identity": 2,
-   "location": 85,
+   "location": 86,
    "channel": 10,
    "source": 2,
    "manual": 45,
@@ -55,13 +55,13 @@
   },
   "today": {
    "protected": 22,
-   "known": 7,
+   "known": 8,
    "origin": 7,
-   "grant": 101,
+   "grant": 102,
    "form": 20,
    "outreach": 16,
    "identity": 2,
-   "location": 60,
+   "location": 61,
    "channel": 7,
    "source": 1,
    "manual": 27,
@@ -77,24 +77,24 @@
   },
   "calls": 0
  },
- "updated": "2026-12-20T14:59:43.113Z",
- "updated_gaza": "2026-12-20 16:59",
+ "updated": "2026-12-20T15:02:32.515Z",
+ "updated_gaza": "2026-12-20 17:02",
  "totals": {
-  "sent": 2226,
-  "auto": 918,
-  "recipients": 1855,
-  "domains": 1490,
+  "sent": 2229,
+  "auto": 921,
+  "recipients": 1858,
+  "domains": 1493,
   "bounces": 57,
   "replies": 97
  },
  "today": {
   "date": "2026-12-20",
-  "auto_new": 27,
+  "auto_new": 30,
   "auto_followup": 0,
   "manual": 74,
   "bounces": 4,
   "replies": 4,
-  "last24h": 117
+  "last24h": 120
  },
  "queue": {
   "followups": 0,
@@ -269,7 +269,7 @@
   },
   {
    "date": "2026-12-20",
-   "auto_new": 27,
+   "auto_new": 30,
    "auto_followup": 0,
    "manual": 74,
    "bounces": 4,
@@ -311,7 +311,7 @@
   },
   {
    "month": "2026-12",
-   "auto_new": 819,
+   "auto_new": 822,
    "auto_followup": 99,
    "manual": 156,
    "bounces": 44,
