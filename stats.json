@@ -12,13 +12,13 @@
   "checked": 3
  },
  "research": {
-  "at": 1797767075482,
+  "at": 1797767271594,
   "evidence": {
    "reviewed": 7,
    "checkTerms": 0,
    "checkLocation": 6,
    "checkChannel": 3,
-   "insufficient": 18,
+   "insufficient": 19,
    "unreadable": 2,
    "restricted": 0,
    "waiting": 0
@@ -36,8 +36,8 @@
   "current": true,
   "total": 374,
   "added": 222,
-  "priority": 29,
-  "eligible": 1,
+  "priority": 30,
+  "eligible": 3,
   "confirmed": 0,
   "all": {
    "protected": 53,
@@ -48,8 +48,8 @@
    "outreach": 36,
    "identity": 0,
    "location": 77,
-   "channel": 9,
-   "source": 2,
+   "channel": 10,
+   "source": 1,
    "manual": 46,
    "verified": 0
   },
@@ -77,8 +77,8 @@
   },
   "calls": 0
  },
- "updated": "2026-12-20T11:45:17.860Z",
- "updated_gaza": "2026-12-20 13:45",
+ "updated": "2026-12-20T11:48:31.363Z",
+ "updated_gaza": "2026-12-20 13:48",
  "totals": {
   "sent": 2213,
   "auto": 905,
