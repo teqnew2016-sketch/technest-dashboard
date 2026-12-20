@@ -1,8 +1,8 @@
 {
  "newTarget": {
   "target": 100,
-  "confirmed": 23,
-  "remaining": 77,
+  "confirmed": 24,
+  "remaining": 76,
   "bounced": 1
  },
  "notices": {
@@ -12,13 +12,13 @@
   "checked": 4
  },
  "research": {
-  "at": 1797782199740,
+  "at": 1797782689447,
   "evidence": {
    "reviewed": 6,
    "checkTerms": 0,
    "checkLocation": 6,
    "checkChannel": 4,
-   "insufficient": 22,
+   "insufficient": 23,
    "unreadable": 2,
    "restricted": 0,
    "waiting": 0
@@ -29,16 +29,16 @@
    "found": 1,
    "unreadable": 10
   },
-  "lastAuto": 1797781209091,
-  "runs": 16,
-  "delivered": 26,
-  "scheduled": false,
+  "lastAuto": 1797782689447,
+  "runs": 17,
+  "delivered": 27,
+  "scheduled": true,
   "current": true,
   "total": 437,
   "added": 285,
-  "priority": 34,
-  "eligible": 4,
-  "confirmed": 0,
+  "priority": 35,
+  "eligible": 2,
+  "confirmed": 1,
   "all": {
    "protected": 58,
    "known": 12,
@@ -48,8 +48,8 @@
    "outreach": 43,
    "identity": 3,
    "location": 88,
-   "channel": 10,
-   "source": 2,
+   "channel": 11,
+   "source": 1,
    "manual": 48,
    "verified": 0
   },
@@ -77,24 +77,24 @@
   },
   "calls": 0
  },
- "updated": "2026-12-20T15:57:26.847Z",
- "updated_gaza": "2026-12-20 17:57",
+ "updated": "2026-12-20T16:05:35.464Z",
+ "updated_gaza": "2026-12-20 18:05",
  "totals": {
-  "sent": 2230,
-  "auto": 922,
-  "recipients": 1859,
-  "domains": 1494,
+  "sent": 2231,
+  "auto": 923,
+  "recipients": 1860,
+  "domains": 1495,
   "bounces": 57,
   "replies": 97
  },
  "today": {
   "date": "2026-12-20",
-  "auto_new": 31,
+  "auto_new": 32,
   "auto_followup": 0,
   "manual": 74,
   "bounces": 4,
   "replies": 4,
-  "last24h": 121
+  "last24h": 122
  },
  "queue": {
   "followups": 0,
@@ -269,7 +269,7 @@
   },
   {
    "date": "2026-12-20",
-   "auto_new": 31,
+   "auto_new": 32,
    "auto_followup": 0,
    "manual": 74,
    "bounces": 4,
@@ -311,7 +311,7 @@
   },
   {
    "month": "2026-12",
-   "auto_new": 823,
+   "auto_new": 824,
    "auto_followup": 99,
    "manual": 156,
    "bounces": 44,
