@@ -12,7 +12,7 @@
   "checked": 6
  },
  "research": {
-  "at": 1797799714911,
+  "at": 1797800312822,
   "evidence": {
    "reviewed": 6,
    "checkTerms": 0,
@@ -29,8 +29,8 @@
    "found": 1,
    "unreadable": 11
   },
-  "lastAuto": 1797799714911,
-  "runs": 27,
+  "lastAuto": 1797800312822,
+  "runs": 28,
   "delivered": 35,
   "scheduled": true,
   "current": true,
@@ -77,8 +77,8 @@
   },
   "calls": 0
  },
- "updated": "2026-12-20T20:50:38.578Z",
- "updated_gaza": "2026-12-20 22:50",
+ "updated": "2026-12-20T20:59:09.637Z",
+ "updated_gaza": "2026-12-20 22:59",
  "totals": {
   "sent": 2242,
   "auto": 931,
