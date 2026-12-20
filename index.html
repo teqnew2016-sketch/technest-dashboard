@@ -87,7 +87,7 @@ svg text{font:13px "IBM Plex Sans Arabic",Tahoma,sans-serif;fill:var(--mute);pai
    <div class="meter"><div id="meter" style="width:0"></div></div>
   </div>
   <div>
-   <h2>ما بقي في الطابور</h2>
+   <h2>طابور الإرسال العام</h2>
    <div id="queue"></div>
    <p class="note">الجهات التي ردّت سابقاً لا تصلها رسالة آلية: تنتظر موافقة الفريق. والجهات الإعلامية تنتظر مراجعة.</p>
   </div>
@@ -102,8 +102,8 @@ svg text{font:13px "IBM Plex Sans Arabic",Tahoma,sans-serif;fill:var(--mute);pai
   </div>
   <div>
    <h2>كيف تُحسب الأرقام</h2>
-   <p class="note">تُقرأ الأرقام مباشرة من صندوق البريد المؤسسي info@technestgaza.com كل ساعة: مجلد «المرسلة» للرسائل الخارجة، والوارد للارتدادات والردود. الرسائل الداخلية والتجريبية مستبعدة. تعرض اللوحة أعداداً فقط، دون أي عنوان بريد أو اسم جهة.</p>
-   <p class="note">«المُرسل الآلي» هو نظام الحملة على GitHub. «إرسال يدوي» هو كل ما أُرسل من الصندوق نفسه قبله أو بجانبه. الأيام بتوقيت غزة.</p>
+   <p class="note">تُحدَّث الأعداد من البريد المؤسسي بعد الدورات السحابية وكل ساعة. يعتمد الحساب على مجلد «المرسلة» للرسائل الخارجة، والوارد للارتدادات والردود. الرسائل الداخلية والتجريبية مستبعدة. تعرض اللوحة أعداداً فقط، دون أي عنوان بريد أو اسم جهة.</p>
+   <p class="note">«المُرسل الآلي» هو نظام الحملة السحابي. «إرسال يدوي» هو كل ما أُرسل من الصندوق نفسه قبله أو بجانبه. الأيام بتوقيت غزة.</p>
   </div>
  </div>
 </section>
@@ -164,15 +164,16 @@ function showResearch(st){
  const b=list([['protected','استبعاد أو حجز'],['known','سابق أو مكرر'],['origin','مراجعة رابط المصدر'],['identity','الهوية أو نطاق العمل'],['channel','قناة غير مؤكدة'],['source','تعذّرت القراءة']])
  const max=Math.max(1,...a.concat(b).map(x=>x[1]))
  rows('routes',a,max);rows('blocks',b,max,'c')
- el('issue').textContent='كل الوارد · '+fmt(r.priority)+' أولوية للمراجعة مرتبطة بغزة أو فلسطين. آخر فحص للشراكات وجد '+fmt(r.eligible)+' مؤهلة بعد مطابقة السجلات والبريد.'+(r.scheduled?' تأكد إرسال '+fmt(r.confirmed)+' في هذه الدورة.':' الاختبار لا يرسل رسائل.')
+ el('issue').textContent='كل الوارد · حالات ذات أولوية للمراجعة وعددها '+fmt(r.priority)+' مرتبطة بغزة أو فلسطين. آخر فحص للشراكات وجد '+fmt(r.eligible)+' مؤهلة بعد مطابقة السجلات والبريد.'+(r.scheduled?' تأكد إرسال '+fmt(r.confirmed)+' في هذه الدورة.':' الاختبار لا يرسل رسائل.')
  el('details').hidden=false
 }
 const render=st=>{
  showResearch(st)
  S=st;const t=st.today,q=st.queue,auto=t.auto_new+t.auto_followup,left=q.followups+q.news;
- document.getElementById("title").textContent=left>0?`أرسل النظام ${fmt(auto)} رسالة اليوم، وبقي ${fmt(left)} في الطابور`:`أرسل النظام ${fmt(auto)} رسالة اليوم، والطابور الآلي فارغ`;
- document.getElementById("stamp").textContent=`آخر تحديث ${st.updated_gaza} بتوقيت غزة · يتحدث كل ساعة`;
- const k=[[st.totals.sent,"رسالة خارجية منذ البداية"],[auto,"أرسلها النظام الآلي اليوم"],[left,"متبقية في الطابور الآلي"],[st.totals.recipients,`عنواناً في ${fmt(st.totals.domains)} جهة (نطاقاً)`],[st.totals.replies,"ردّاً وصل منذ البداية"]];
+ const available=st.research?.current && !st.research.scheduled ? st.research.eligible : 0;
+ document.getElementById("title").textContent='إرسالات اليوم الآلية · '+fmt(auto)+(available?' — مؤهل للشراكة في الاختبار الأخير · '+fmt(available):left?' — بانتظار الإرسال العام · '+fmt(left):' — الطابور العام فارغ');
+ document.getElementById("stamp").textContent=`آخر تحديث ${st.updated_gaza} بتوقيت غزة · بعد الدورات السحابية وكل ساعة`;
+ const k=[[st.totals.sent,"رسالة خارجية منذ البداية"],[auto,"رسائل آلية اليوم"],[left,"في طابور الإرسال العام"],[st.totals.recipients,`عنواناً في ${fmt(st.totals.domains)} جهة (نطاقاً)`],[st.totals.replies,"ردّاً وصل منذ البداية"]];
  document.getElementById("kpis").innerHTML=k.map(x=>`<div class="kpi"><b>${fmt(x[0])}</b><span>${esc(x[1])}</span></div>`).join("");
  const tr=[["رسائل لجهات جديدة",t.auto_new],["متابعات",t.auto_followup],["إرسال يدوي",t.manual],["ارتدادات",t.bounces],["ردود وصلت",t.replies]];
  rows("today",tr,Math.max(1,...tr.map(x=>x[1])),"c");
