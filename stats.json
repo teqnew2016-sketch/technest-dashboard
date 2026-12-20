@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-20T09:36:52.340Z",
- "updated_gaza": "2026-12-20 11:36",
+ "research": {
+  "at": 1797759898400,
+  "scheduled": false,
+  "current": true,
+  "total": 336,
+  "added": 184,
+  "priority": 39,
+  "eligible": 0,
+  "confirmed": 0,
+  "all": {
+   "protected": 44,
+   "known": 10,
+   "origin": 7,
+   "grant": 84,
+   "form": 29,
+   "outreach": 35,
+   "identity": 80,
+   "channel": 5,
+   "source": 1,
+   "manual": 41,
+   "verified": 0
+  },
+  "today": {
+   "protected": 13,
+   "known": 6,
+   "origin": 4,
+   "grant": 61,
+   "form": 12,
+   "outreach": 10,
+   "identity": 52,
+   "channel": 3,
+   "source": 1,
+   "manual": 22,
+   "verified": 0
+  }
+ },
+ "updated": "2026-12-20T09:45:29.886Z",
+ "updated_gaza": "2026-12-20 11:45",
  "totals": {
   "sent": 2204,
   "auto": 896,
