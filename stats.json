@@ -12,7 +12,7 @@
   "checked": 4
  },
  "research": {
-  "at": 1797779303232,
+  "at": 1797779417194,
   "evidence": {
    "reviewed": 6,
    "checkTerms": 0,
@@ -37,7 +37,7 @@
   "total": 425,
   "added": 273,
   "priority": 31,
-  "eligible": 0,
+  "eligible": 1,
   "confirmed": 0,
   "all": {
    "protected": 56,
@@ -77,8 +77,8 @@
   },
   "calls": 0
  },
- "updated": "2026-12-20T15:09:00.382Z",
- "updated_gaza": "2026-12-20 17:09",
+ "updated": "2026-12-20T15:10:57.145Z",
+ "updated_gaza": "2026-12-20 17:10",
  "totals": {
   "sent": 2229,
   "auto": 921,
