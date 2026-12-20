@@ -80,7 +80,7 @@ svg text{font:13px "IBM Plex Sans Arabic",Tahoma,sans-serif;fill:var(--mute);pai
    <div id="details" hidden>
     <div id="cycle48"></div>
     <div class="cols"><div><h3>مسارات المعالجة</h3><div id="routes"></div></div><div><h3>ما الذي منع التأهيل؟</h3><div id="blocks"></div></div></div>
-    <p id="issue"></p>
+    <p id="issue"></p><p class="note" id="sources48"></p>
     <details id="inspect48" hidden open>
       <summary id="inspectTitle"></summary>
       <div class="kpis" id="signals48"></div>
@@ -189,6 +189,8 @@ function showResearch(st){
  }else badges.push('بانتظار أول دورة تلقائية مسجّلة بعد التحديث')
  el('cycle48').innerHTML=badges.map((x,i)=>'<span class="'+(i===0&&ago>60?'late':'')+'">'+esc(x)+'</span>').join('')
  el('issue').textContent='كل الوارد · أولويات المراجعة '+fmt(r.priority)+' · اجتاز فحص الشراكات والسجلات والبريد '+fmt(r.eligible)+' · '+(r.scheduled?'إرسال مؤكد في الدورة '+fmt(r.confirmed):'نتائج اختبار لا تُحسب ضمن الإرسال')
+ const discovery=st.discovery, proj=discovery?.projects
+ el('sources48').textContent=discovery ? ((proj?'دليل مشاريع فلسطين · '+fmt(proj.records)+' سجلًا، منها '+fmt(proj.distinct)+' بعد دمج العنوان والجهة المتطابقين. '+fmt(proj.gaza)+' عنوانًا يذكر غزة، منها '+fmt(proj.college)+' تذكر التعليم الجامعي. ':'تعذّر تحديث دليل المشاريع. ')+(discovery.calls==null?'بانتظار تحديث بوابة الشراكات الأممية.':'دعوات التعليم المطابقة في البوابة الأممية · '+fmt(discovery.calls))+ ' تُحسب المشاريع منفصلة عن فرص التقديم.') : ''
  const e=r.evidence
  el('inspect48').hidden=!e
  if(e){
