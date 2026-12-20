@@ -77,15 +77,15 @@
   },
   "calls": 0
  },
- "updated": "2026-12-20T17:42:49.137Z",
- "updated_gaza": "2026-12-20 19:42",
+ "updated": "2026-12-20T17:48:51.597Z",
+ "updated_gaza": "2026-12-20 19:48",
  "totals": {
   "sent": 2240,
   "auto": 929,
   "recipients": 1867,
   "domains": 1502,
   "bounces": 59,
-  "replies": 97
+  "replies": 98
  },
  "today": {
   "date": "2026-12-20",
@@ -93,8 +93,8 @@
   "auto_followup": 0,
   "manual": 77,
   "bounces": 6,
-  "replies": 4,
-  "last24h": 121
+  "replies": 5,
+  "last24h": 119
  },
  "queue": {
   "followups": 0,
@@ -273,7 +273,7 @@
    "auto_followup": 0,
    "manual": 77,
    "bounces": 6,
-   "replies": 4
+   "replies": 5
   }
  ],
  "monthly": [
@@ -315,7 +315,7 @@
    "auto_followup": 99,
    "manual": 159,
    "bounces": 46,
-   "replies": 79
+   "replies": 80
   }
  ]
 }
