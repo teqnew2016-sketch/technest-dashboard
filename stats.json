@@ -1,24 +1,24 @@
 {
  "newTarget": {
   "target": 100,
-  "confirmed": 6,
-  "remaining": 94,
-  "bounced": 0
+  "confirmed": 9,
+  "remaining": 91,
+  "bounced": 1
  },
  "notices": {
-  "matched": 1,
+  "matched": 2,
   "possible": 0,
   "unknown": 0,
-  "checked": 3
+  "checked": 4
  },
  "research": {
-  "at": 1797767271594,
+  "at": 1797768328883,
   "evidence": {
    "reviewed": 7,
    "checkTerms": 0,
    "checkLocation": 6,
-   "checkChannel": 3,
-   "insufficient": 19,
+   "checkChannel": 4,
+   "insufficient": 18,
    "unreadable": 2,
    "restricted": 0,
    "waiting": 0
@@ -29,27 +29,27 @@
    "found": 1,
    "unreadable": 8
   },
-  "lastAuto": 1797766948918,
-  "runs": 6,
-  "delivered": 9,
-  "scheduled": false,
+  "lastAuto": 1797768328883,
+  "runs": 7,
+  "delivered": 12,
+  "scheduled": true,
   "current": true,
-  "total": 374,
-  "added": 222,
+  "total": 377,
+  "added": 225,
   "priority": 30,
   "eligible": 3,
-  "confirmed": 0,
+  "confirmed": 3,
   "all": {
    "protected": 53,
    "known": 11,
    "origin": 7,
-   "grant": 102,
+   "grant": 104,
    "form": 31,
    "outreach": 36,
-   "identity": 0,
+   "identity": 1,
    "location": 77,
-   "channel": 10,
-   "source": 1,
+   "channel": 9,
+   "source": 2,
    "manual": 46,
    "verified": 0
   },
@@ -57,10 +57,10 @@
    "protected": 20,
    "known": 7,
    "origin": 4,
-   "grant": 79,
+   "grant": 81,
    "form": 15,
    "outreach": 11,
-   "identity": 0,
+   "identity": 1,
    "location": 52,
    "channel": 6,
    "source": 1,
@@ -77,24 +77,24 @@
   },
   "calls": 0
  },
- "updated": "2026-12-20T12:01:53.510Z",
- "updated_gaza": "2026-12-20 14:01",
+ "updated": "2026-12-20T12:06:56.154Z",
+ "updated_gaza": "2026-12-20 14:06",
  "totals": {
-  "sent": 2213,
-  "auto": 905,
-  "recipients": 1842,
-  "domains": 1477,
-  "bounces": 56,
+  "sent": 2216,
+  "auto": 908,
+  "recipients": 1845,
+  "domains": 1480,
+  "bounces": 57,
   "replies": 97
  },
  "today": {
   "date": "2026-12-20",
-  "auto_new": 14,
+  "auto_new": 17,
   "auto_followup": 0,
   "manual": 74,
-  "bounces": 3,
+  "bounces": 4,
   "replies": 4,
-  "last24h": 104
+  "last24h": 107
  },
  "queue": {
   "followups": 0,
@@ -269,10 +269,10 @@
   },
   {
    "date": "2026-12-20",
-   "auto_new": 14,
+   "auto_new": 17,
    "auto_followup": 0,
    "manual": 74,
-   "bounces": 3,
+   "bounces": 4,
    "replies": 4
   }
  ],
@@ -311,10 +311,10 @@
   },
   {
    "month": "2026-12",
-   "auto_new": 806,
+   "auto_new": 809,
    "auto_followup": 99,
    "manual": 156,
-   "bounces": 43,
+   "bounces": 44,
    "replies": 79
   }
  ]
