@@ -1,15 +1,15 @@
 {
  "research": {
-  "at": 1797761103470,
+  "at": 1797761288536,
   "evidence": {
-   "reviewed": 5,
-   "checkTerms": 1,
-   "checkLocation": 4,
+   "reviewed": 7,
+   "checkTerms": 0,
+   "checkLocation": 6,
    "checkChannel": 2,
-   "insufficient": 15,
-   "unreadable": 2,
+   "insufficient": 20,
+   "unreadable": 3,
    "restricted": 0,
-   "waiting": 10
+   "waiting": 0
   },
   "lastAuto": null,
   "runs": 0,
@@ -18,11 +18,11 @@
   "current": true,
   "total": 344,
   "added": 192,
-  "priority": 34,
+  "priority": 31,
   "eligible": 3,
   "confirmed": 0,
   "all": {
-   "protected": 45,
+   "protected": 46,
    "known": 11,
    "origin": 7,
    "grant": 87,
@@ -31,11 +31,11 @@
    "identity": 81,
    "channel": 5,
    "source": 0,
-   "manual": 42,
+   "manual": 41,
    "verified": 1
   },
   "today": {
-   "protected": 14,
+   "protected": 15,
    "known": 7,
    "origin": 4,
    "grant": 64,
@@ -44,12 +44,21 @@
    "identity": 54,
    "channel": 3,
    "source": 0,
-   "manual": 23,
+   "manual": 22,
    "verified": 0
   }
  },
- "updated": "2026-12-20T10:07:06.701Z",
- "updated_gaza": "2026-12-20 12:07",
+ "discovery": {
+  "projects": {
+   "records": 162,
+   "distinct": 135,
+   "gaza": 38,
+   "college": 4
+  },
+  "calls": 0
+ },
+ "updated": "2026-12-20T10:08:54.073Z",
+ "updated_gaza": "2026-12-20 12:08",
  "totals": {
   "sent": 2204,
   "auto": 896,
