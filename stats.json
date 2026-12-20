@@ -1,11 +1,11 @@
 {
  "research": {
-  "at": 1797761696363,
+  "at": 1797761816543,
   "evidence": {
    "reviewed": 7,
    "checkTerms": 0,
    "checkLocation": 6,
-   "checkChannel": 2,
+   "checkChannel": 3,
    "insufficient": 20,
    "unreadable": 3,
    "restricted": 0,
@@ -13,20 +13,20 @@
   },
   "widened": {
    "total": 73,
-   "checked": 16,
-   "found": 0,
-   "unreadable": 1
+   "checked": 32,
+   "found": 1,
+   "unreadable": 3
   },
-  "lastAuto": null,
-  "runs": 0,
-  "delivered": 0,
-  "scheduled": false,
+  "lastAuto": 1797761816543,
+  "runs": 1,
+  "delivered": 3,
+  "scheduled": true,
   "current": true,
   "total": 344,
   "added": 192,
-  "priority": 31,
+  "priority": 32,
   "eligible": 3,
-  "confirmed": 0,
+  "confirmed": 3,
   "all": {
    "protected": 46,
    "known": 11,
@@ -65,24 +65,24 @@
   },
   "calls": 0
  },
- "updated": "2026-12-20T10:15:39.096Z",
- "updated_gaza": "2026-12-20 12:15",
+ "updated": "2026-12-20T10:18:32.827Z",
+ "updated_gaza": "2026-12-20 12:18",
  "totals": {
-  "sent": 2204,
-  "auto": 896,
-  "recipients": 1833,
-  "domains": 1468,
-  "bounces": 55,
+  "sent": 2207,
+  "auto": 899,
+  "recipients": 1836,
+  "domains": 1471,
+  "bounces": 56,
   "replies": 97
  },
  "today": {
   "date": "2026-12-20",
-  "auto_new": 5,
+  "auto_new": 8,
   "auto_followup": 0,
   "manual": 74,
-  "bounces": 2,
+  "bounces": 3,
   "replies": 4,
-  "last24h": 95
+  "last24h": 98
  },
  "queue": {
   "followups": 0,
@@ -257,10 +257,10 @@
   },
   {
    "date": "2026-12-20",
-   "auto_new": 5,
+   "auto_new": 8,
    "auto_followup": 0,
    "manual": 74,
-   "bounces": 2,
+   "bounces": 3,
    "replies": 4
   }
  ],
@@ -299,10 +299,10 @@
   },
   {
    "month": "2026-12",
-   "auto_new": 797,
+   "auto_new": 800,
    "auto_followup": 99,
    "manual": 156,
-   "bounces": 42,
+   "bounces": 43,
    "replies": 79
   }
  ]
