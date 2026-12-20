@@ -12,7 +12,7 @@
   "checked": 4
  },
  "research": {
-  "at": 1797781209091,
+  "at": 1797781297974,
   "evidence": {
    "reviewed": 6,
    "checkTerms": 0,
@@ -32,12 +32,12 @@
   "lastAuto": 1797781209091,
   "runs": 16,
   "delivered": 26,
-  "scheduled": true,
+  "scheduled": false,
   "current": true,
   "total": 435,
   "added": 283,
   "priority": 34,
-  "eligible": 1,
+  "eligible": 3,
   "confirmed": 0,
   "all": {
    "protected": 57,
@@ -77,8 +77,8 @@
   },
   "calls": 0
  },
- "updated": "2026-12-20T15:40:57.179Z",
- "updated_gaza": "2026-12-20 17:40",
+ "updated": "2026-12-20T15:42:12.341Z",
+ "updated_gaza": "2026-12-20 17:42",
  "totals": {
   "sent": 2230,
   "auto": 922,
