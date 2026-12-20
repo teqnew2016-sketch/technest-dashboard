@@ -1,4 +1,10 @@
 {
+ "newTarget": {
+  "target": 100,
+  "confirmed": 4,
+  "remaining": 96,
+  "bounced": 0
+ },
  "notices": {
   "matched": 1,
   "possible": 0,
@@ -71,8 +77,8 @@
   },
   "calls": 0
  },
- "updated": "2026-12-20T11:38:44.233Z",
- "updated_gaza": "2026-12-20 13:38",
+ "updated": "2026-12-20T11:39:43.836Z",
+ "updated_gaza": "2026-12-20 13:39",
  "totals": {
   "sent": 2211,
   "auto": 903,
