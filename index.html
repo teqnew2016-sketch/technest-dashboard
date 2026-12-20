@@ -99,6 +99,7 @@ svg text{font:13px "IBM Plex Sans Arabic",Tahoma,sans-serif;fill:var(--mute);pai
   <div>
    <h2>اليوم</h2>
    <div id="today"></div>
+   <p class="note" id="delivery48"></p>
    <p class="note" id="limitNote"></p>
    <div class="meter"><div id="meter" style="width:0"></div></div>
   </div>
@@ -212,6 +213,10 @@ const render=st=>{
  document.getElementById("kpis").innerHTML=k.map(x=>`<div class="kpi"><b>${fmt(x[0])}</b><span>${esc(x[1])}</span></div>`).join("");
  const tr=[["رسائل لجهات جديدة",t.auto_new],["متابعات",t.auto_followup],["إرسال يدوي",t.manual],["ارتدادات",t.bounces],["ردود وصلت",t.replies]];
  rows("today",tr,Math.max(1,...tr.map(x=>x[1])),"c");
+ const n=st.notices
+ document.getElementById('delivery48').textContent=n&&n.checked===t.bounces?
+  'إشعارات الارتداد لكل الصندوق اليوم · '+fmt(n.checked)+'، منها ما يطابق معرّف '+fmt(n.matched)+' من رسائل اليوم الآلية. مطابقة بالعنوان فقط · '+fmt(n.possible)+'، إشعارات غير محسومة · '+fmt(n.unknown)+'. ظهور الرسالة بالمرسلة لا يثبت التسليم.':
+  'الارتدادات تشمل الصندوق كله. بانتظار اكتمال المطابقة.'
  const cap=st.limits.mailbox_24h,used=t.last24h;
  document.getElementById("limitNote").textContent=`خرج من الصندوق ${fmt(used)} رسالة في آخر 24 ساعة، من حد ${fmt(cap)}.`;
  document.getElementById("meter").style.width=Math.min(100,used/cap*100).toFixed(1)+"%";
