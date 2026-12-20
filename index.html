@@ -175,9 +175,9 @@ function showResearch(st){
  scope.onchange=()=>showResearch(st)
  const all=scope.value==='all', data=all?r.all:r.today, total=all?r.total:r.added
  el('probe').textContent=(stale?'تأخّر تحديث البحث · ':'')+stamp+' بتوقيت غزة · '+(r.scheduled?'فحص مجدول':'اختبار دون إرسال')+' · '+fmt(total)+' صفًا من أصل '+fmt(r.total)
- const list=items=>items.map(([key,title])=>[title,data[key]])
+ const list=items=>items.map(([key,title])=>[title,data[key]||0])
  const a=list([['grant','منح'],['form','نماذج'],['outreach','نشر وتواصل عام'],['manual','مراجعة الشراكة'],['verified','استوفى فحص المصدر']])
- const b=list([['protected','استبعاد أو حجز'],['known','سابق أو مكرر'],['origin','مراجعة رابط المصدر'],['identity','الهوية أو نطاق العمل'],['channel','قناة غير مؤكدة'],['source','تعذّرت القراءة']])
+ const b=list([['protected','استبعاد أو حجز'],['known','سابق أو مكرر'],['origin','مراجعة رابط المصدر'],['identity','location' in data?'مطابقة اسم الجهة بالنطاق':'الهوية أو نطاق العمل'],...('location' in data?[['location','غزة غير مذكورة في وصف البرنامج']]:[]),['channel','قناة غير مؤكدة'],['source','تعذّرت القراءة']])
  const max=Math.max(1,...a.concat(b).map(x=>x[1]))
  rows('routes',a,max);rows('blocks',b,max,'c')
  const badges=[]
@@ -192,6 +192,8 @@ function showResearch(st){
  const discovery=st.discovery, proj=discovery?.projects
  el('sources48').textContent=discovery ? ((proj?'دليل مشاريع فلسطين · '+fmt(proj.records)+' سجلًا، منها '+fmt(proj.distinct)+' بعد دمج العنوان والجهة المتطابقين. '+fmt(proj.gaza)+' عنوانًا يذكر غزة، منها '+fmt(proj.college)+' تذكر التعليم الجامعي. ':'تعذّر تحديث دليل المشاريع. ')+(discovery.calls==null?'بانتظار تحديث بوابة الشراكات الأممية.':'دعوات التعليم المطابقة في البوابة الأممية · '+fmt(discovery.calls))+ ' تُحسب المشاريع منفصلة عن فرص التقديم.') : ''
  const e=r.evidence
+ const w=r.widened
+ if(w?.total)el('sources48').textContent+=' فحص إضافي لجهات لم تذكر غزة في الوصف · قُرئت مصادر '+fmt(w.checked-w.unreadable)+' من '+fmt(w.total)+'، تعذّرت قراءة '+fmt(w.unreadable)+'، ورُشّحت '+fmt(w.found)+' للمراجعة فقط.'
  el('inspect48').hidden=!e
  if(e){
   const items=[['تحتاج تدقيق الشروط',e.checkTerms],['تحتاج قناة رسمية',e.checkChannel],['تحتاج إثبات شمول فلسطين',e.checkLocation],['الدليل غير كافٍ',e.insufficient],['قيود منشورة',e.restricted],['تعذّرت القراءة',e.unreadable],['بانتظار الفحص',e.waiting],['حُسمت بالمراجعة',e.reviewed]]
