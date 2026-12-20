@@ -55,6 +55,16 @@ svg text{font:13px "IBM Plex Sans Arabic",Tahoma,sans-serif;fill:var(--mute);pai
 #pipe .row{padding:4px 0;font-size:15px}
 #pipe [hidden]{display:none}
 #probe{font-size:14px;color:var(--mute)}
+
+#cycle48{font-size:15px;margin:12px 0;display:flex;flex-wrap:wrap;gap:8px}
+#cycle48 span{background:var(--panel);border:1px solid var(--rule);border-radius:18px;padding:4px 13px}
+#cycle48 .late{border-color:var(--claret);font-weight:700}
+#pipe summary{cursor:pointer;font-weight:700;line-height:2}
+#pipe summary:focus-visible,#scope:focus-visible{outline:2px solid var(--teal)}
+#inspect48{background:var(--panel);border-radius:10px;padding:9px 16px}
+#inspect48 .kpis{margin:10px 0}
+#inspect48 .kpi b{font-size:24px}
+#pipe h3{margin:7px 0;font-size:16px}
 </style>
 </head>
 <body>
@@ -68,8 +78,14 @@ svg text{font:13px "IBM Plex Sans Arabic",Tahoma,sans-serif;fill:var(--mute);pai
    <select aria-label="نطاق نتائج البحث" id="scope"><option value="today">إضافات اليوم</option><option value="all">كل الوارد</option></select></div>
    <p id="probe" role="status">بانتظار بيانات دورة البحث</p>
    <div id="details" hidden>
-    <div class="cols"><div id="routes"></div><div id="blocks"></div></div>
+    <div id="cycle48"></div>
+    <div class="cols"><div><h3>مسارات المعالجة</h3><div id="routes"></div></div><div><h3>ما الذي منع التأهيل؟</h3><div id="blocks"></div></div></div>
     <p id="issue"></p>
+    <details id="inspect48" hidden open>
+      <summary id="inspectTitle"></summary>
+      <div class="kpis" id="signals48"></div>
+      <p class="note">هذه مؤشرات من نصوص المواقع، وقد تتعلق ببرامج مختلفة في الصفحة نفسها. يلزم التحقق من الأهلية والموعد والقناة قبل اعتماد الفرصة.</p>
+    </details>
     <p class="note">كل صف بحث يظهر مرة واحدة حسب أول سبب حاسم. أعداد الإرسال في الأعلى تشمل كل مسارات الحملة، وقد تخص جهات جُمعت في أيام سابقة. المنح والنماذج تحتاج مراجعة مستقلة.</p>
    </div>
   </div>
@@ -164,7 +180,22 @@ function showResearch(st){
  const b=list([['protected','استبعاد أو حجز'],['known','سابق أو مكرر'],['origin','مراجعة رابط المصدر'],['identity','الهوية أو نطاق العمل'],['channel','قناة غير مؤكدة'],['source','تعذّرت القراءة']])
  const max=Math.max(1,...a.concat(b).map(x=>x[1]))
  rows('routes',a,max);rows('blocks',b,max,'c')
- el('issue').textContent='كل الوارد · حالات ذات أولوية للمراجعة وعددها '+fmt(r.priority)+' مرتبطة بغزة أو فلسطين. آخر فحص للشراكات وجد '+fmt(r.eligible)+' مؤهلة بعد مطابقة السجلات والبريد.'+(r.scheduled?' تأكد إرسال '+fmt(r.confirmed)+' في هذه الدورة.':' الاختبار لا يرسل رسائل.')
+ const badges=[]
+ const ago=r.lastAuto ? Math.max(0,Math.floor((Date.now()-r.lastAuto)/60000)) : null
+ if(ago!==null){
+  const clock=new Date(r.lastAuto).toLocaleTimeString('ar-EG',{timeZone:'Asia/Gaza',hour:'2-digit',minute:'2-digit'})
+  badges.push('آخر دورة تلقائية · '+clock+(ago>60?' · أكثر من ساعة':''))
+  badges.push('دورات تلقائية مسجّلة اليوم · '+fmt(r.runs),'شراكات أُرسلت فيها · '+fmt(r.delivered))
+ }else badges.push('بانتظار أول دورة تلقائية مسجّلة بعد التحديث')
+ el('cycle48').innerHTML=badges.map((x,i)=>'<span class="'+(i===0&&ago>60?'late':'')+'">'+esc(x)+'</span>').join('')
+ el('issue').textContent='كل الوارد · أولويات المراجعة '+fmt(r.priority)+' · اجتاز فحص الشراكات والسجلات والبريد '+fmt(r.eligible)+' · '+(r.scheduled?'إرسال مؤكد في الدورة '+fmt(r.confirmed):'نتائج اختبار لا تُحسب ضمن الإرسال')
+ const e=r.evidence
+ el('inspect48').hidden=!e
+ if(e){
+  const items=[['تحتاج تدقيق الشروط',e.checkTerms],['تحتاج قناة رسمية',e.checkChannel],['تحتاج إثبات شمول فلسطين',e.checkLocation],['الدليل غير كافٍ',e.insufficient],['قيود منشورة',e.restricted],['تعذّرت القراءة',e.unreadable],['بانتظار الفحص',e.waiting],['حُسمت بالمراجعة',e.reviewed]]
+  el('inspectTitle').textContent='فحص مصادر الأولويات · كل الوارد'
+  el('signals48').innerHTML=items.filter(x=>x[1]>0).map(([name,count])=>'<div class="kpi"><b>'+fmt(count)+'</b><span>'+esc(name)+'</span></div>').join('')
+ }
  el('details').hidden=false
 }
 const render=st=>{
@@ -186,7 +217,7 @@ const render=st=>{
  rows("months",ml,Math.max(1,...ml.map(x=>x[1])));
  draw();
 };
-const load=()=>fetch("stats.json?t="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json();}).then(st=>{if(!st.updated)throw new Error("empty");render(st);}).catch(()=>{if(!S){document.getElementById("stamp").textContent="لم تصل الأرقام الأولى بعد. تُحدَّث اللوحة كل ساعة.";document.getElementById("kpis").innerHTML='<div class="empty">بانتظار أول تحديث من صندوق البريد.</div>';}});
+const load=()=>fetch("stats.json?t="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json();}).then(st=>{if(!st.updated)throw new Error("empty");render(st);}).catch(()=>{if(S)document.getElementById('stamp').textContent='تعذّر التحديث، المعروض آخر قراءة محفوظة · '+S.updated_gaza; if(!S){document.getElementById("stamp").textContent="لم تصل الأرقام الأولى بعد. تُحدَّث اللوحة كل ساعة.";document.getElementById("kpis").innerHTML='<div class="empty">بانتظار أول تحديث من صندوق البريد.</div>';}});
 load();setInterval(load,60e3);
 }
 </script>
