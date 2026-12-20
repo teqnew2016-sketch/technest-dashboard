@@ -1,4 +1,10 @@
 {
+ "notices": {
+  "matched": 1,
+  "possible": 0,
+  "unknown": 0,
+  "checked": 3
+ },
  "research": {
   "at": 1797761816543,
   "evidence": {
@@ -65,8 +71,8 @@
   },
   "calls": 0
  },
- "updated": "2026-12-20T10:18:32.827Z",
- "updated_gaza": "2026-12-20 12:18",
+ "updated": "2026-12-20T10:20:35.498Z",
+ "updated_gaza": "2026-12-20 12:20",
  "totals": {
   "sent": 2207,
   "auto": 899,
