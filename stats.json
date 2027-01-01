@@ -6,31 +6,31 @@
   "checked": 0
  },
  "research": {
-  "at": 1798839512792,
+  "at": 1798840957302,
   "evidence": {
    "reviewed": 0,
    "checkTerms": 6,
    "checkLocation": 28,
    "checkChannel": 54,
-   "insufficient": 272,
+   "insufficient": 271,
    "unreadable": 30,
    "restricted": 1,
    "waiting": 0
   },
   "widened": {
    "total": 806,
-   "checked": 707,
+   "checked": 723,
    "found": 0,
-   "unreadable": 55
+   "unreadable": 58
   },
-  "lastAuto": 1798839512792,
-  "runs": 49,
+  "lastAuto": 1798840957302,
+  "runs": 1,
   "delivered": 0,
   "scheduled": true,
   "current": true,
-  "total": 4877,
-  "added": 405,
-  "priority": 391,
+  "total": 4883,
+  "added": 0,
+  "priority": 390,
   "eligible": 1,
   "confirmed": 0,
   "all": {
@@ -38,41 +38,36 @@
    "known": 161,
    "origin": 329,
    "grant": 1890,
-   "form": 335,
-   "outreach": 233,
+   "form": 338,
+   "outreach": 234,
    "identity": 44,
    "location": 806,
    "channel": 72,
-   "source": 6,
-   "manual": 733,
+   "source": 7,
+   "manual": 734,
    "verified": 0
   },
   "today": {
-   "protected": 8,
-   "known": 6,
-   "origin": 5,
-   "grant": 187,
-   "form": 26,
-   "outreach": 20,
+   "protected": 0,
+   "known": 0,
+   "origin": 0,
+   "grant": 0,
+   "form": 0,
+   "outreach": 0,
    "identity": 0,
-   "location": 63,
-   "channel": 1,
+   "location": 0,
+   "channel": 0,
    "source": 0,
-   "manual": 89,
+   "manual": 0,
    "verified": 0
   }
  },
  "discovery": {
-  "projects": {
-   "records": 162,
-   "distinct": 135,
-   "gaza": 38,
-   "college": 4
-  },
+  "projects": null,
   "calls": 0
  },
- "updated": "2027-01-01T21:39:15.904Z",
- "updated_gaza": "2027-01-01 23:39",
+ "updated": "2027-01-01T22:03:26.651Z",
+ "updated_gaza": "2027-01-02 00:03",
  "totals": {
   "sent": 2267,
   "auto": 939,
@@ -82,8 +77,8 @@
   "replies": 127
  },
  "today": {
-  "date": "2027-01-01",
-  "auto_new": 8,
+  "date": "2027-01-02",
+  "auto_new": 0,
   "auto_followup": 0,
   "manual": 0,
   "bounces": 0,
@@ -101,14 +96,6 @@
   "reserve": 20
  },
  "daily": [
-  {
-   "date": "2026-12-12",
-   "auto_new": 0,
-   "auto_followup": 0,
-   "manual": 6,
-   "bounces": 0,
-   "replies": 1
-  },
   {
    "date": "2026-12-13",
    "auto_new": 0,
@@ -264,6 +251,14 @@
   {
    "date": "2027-01-01",
    "auto_new": 8,
+   "auto_followup": 0,
+   "manual": 0,
+   "bounces": 0,
+   "replies": 0
+  },
+  {
+   "date": "2027-01-02",
+   "auto_new": 0,
    "auto_followup": 0,
    "manual": 0,
    "bounces": 0,
