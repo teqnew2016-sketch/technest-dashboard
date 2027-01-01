@@ -6,7 +6,7 @@
   "checked": 0
  },
  "research": {
-  "at": 1798802849853,
+  "at": 1798803142133,
   "evidence": {
    "reviewed": 0,
    "checkTerms": 6,
@@ -19,12 +19,12 @@
   },
   "widened": {
    "total": 773,
-   "checked": 353,
+   "checked": 369,
    "found": 0,
-   "unreadable": 33
+   "unreadable": 34
   },
-  "lastAuto": 1798802849853,
-  "runs": 23,
+  "lastAuto": 1798803142133,
+  "runs": 24,
   "delivered": 0,
   "scheduled": true,
   "current": true,
@@ -71,8 +71,8 @@
   },
   "calls": 0
  },
- "updated": "2027-01-01T11:28:09.094Z",
- "updated_gaza": "2027-01-01 13:28",
+ "updated": "2027-01-01T11:33:02.878Z",
+ "updated_gaza": "2027-01-01 13:33",
  "totals": {
   "sent": 2264,
   "auto": 936,
