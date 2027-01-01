@@ -6,7 +6,7 @@
   "checked": 0
  },
  "research": {
-  "at": 1798844962076,
+  "at": 1798845422819,
   "evidence": {
    "reviewed": 0,
    "checkTerms": 6,
@@ -19,12 +19,12 @@
   },
   "widened": {
    "total": 808,
-   "checked": 760,
+   "checked": 776,
    "found": 0,
-   "unreadable": 60
+   "unreadable": 62
   },
-  "lastAuto": 1798844962076,
-  "runs": 4,
+  "lastAuto": 1798845422819,
+  "runs": 5,
   "delivered": 0,
   "scheduled": true,
   "current": true,
@@ -42,9 +42,9 @@
    "outreach": 235,
    "identity": 44,
    "location": 808,
-   "channel": 72,
+   "channel": 71,
    "source": 6,
-   "manual": 737,
+   "manual": 738,
    "verified": 0
   },
   "today": {
@@ -63,11 +63,16 @@
   }
  },
  "discovery": {
-  "projects": null,
+  "projects": {
+   "records": 162,
+   "distinct": 135,
+   "gaza": 38,
+   "college": 4
+  },
   "calls": 0
  },
- "updated": "2027-01-01T23:10:49.618Z",
- "updated_gaza": "2027-01-02 01:10",
+ "updated": "2027-01-01T23:17:43.988Z",
+ "updated_gaza": "2027-01-02 01:17",
  "totals": {
   "sent": 2267,
   "auto": 939,
