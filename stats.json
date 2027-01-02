@@ -6,7 +6,7 @@
   "checked": 0
  },
  "research": {
-  "at": 1798884714882,
+  "at": 1798885554507,
   "evidence": {
    "reviewed": 0,
    "checkTerms": 6,
@@ -23,13 +23,13 @@
    "found": 0,
    "unreadable": 68
   },
-  "lastAuto": 1798884714882,
-  "runs": 31,
+  "lastAuto": 1798885554507,
+  "runs": 32,
   "delivered": 0,
   "scheduled": true,
   "current": true,
-  "total": 5086,
-  "added": 203,
+  "total": 5089,
+  "added": 206,
   "priority": 402,
   "eligible": 1,
   "confirmed": 0,
@@ -37,7 +37,7 @@
    "protected": 270,
    "known": 164,
    "origin": 330,
-   "grant": 1980,
+   "grant": 1983,
    "form": 348,
    "outreach": 247,
    "identity": 44,
@@ -51,7 +51,7 @@
    "protected": 2,
    "known": 3,
    "origin": 1,
-   "grant": 90,
+   "grant": 93,
    "form": 10,
    "outreach": 13,
    "identity": 0,
@@ -63,11 +63,16 @@
   }
  },
  "discovery": {
-  "projects": null,
+  "projects": {
+   "records": 162,
+   "distinct": 135,
+   "gaza": 38,
+   "college": 4
+  },
   "calls": 0
  },
- "updated": "2027-01-02T10:12:27.252Z",
- "updated_gaza": "2027-01-02 12:12",
+ "updated": "2027-01-02T10:26:28.486Z",
+ "updated_gaza": "2027-01-02 12:26",
  "totals": {
   "sent": 2267,
   "auto": 939,
