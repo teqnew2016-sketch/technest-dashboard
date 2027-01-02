@@ -6,7 +6,7 @@
   "checked": 0
  },
  "research": {
-  "at": 1798889682741,
+  "at": 1798890062752,
   "evidence": {
    "reviewed": 0,
    "checkTerms": 6,
@@ -23,8 +23,8 @@
    "found": 0,
    "unreadable": 68
   },
-  "lastAuto": 1798889682741,
-  "runs": 35,
+  "lastAuto": 1798890062752,
+  "runs": 36,
   "delivered": 0,
   "scheduled": true,
   "current": true,
@@ -63,16 +63,11 @@
   }
  },
  "discovery": {
-  "projects": {
-   "records": 162,
-   "distinct": 135,
-   "gaza": 38,
-   "college": 4
-  },
+  "projects": null,
   "calls": 0
  },
- "updated": "2027-01-02T11:36:12.664Z",
- "updated_gaza": "2027-01-02 13:36",
+ "updated": "2027-01-02T11:41:34.833Z",
+ "updated_gaza": "2027-01-02 13:41",
  "totals": {
   "sent": 2267,
   "auto": 939,
