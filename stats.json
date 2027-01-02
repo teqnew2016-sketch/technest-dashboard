@@ -6,13 +6,13 @@
   "checked": 0
  },
  "research": {
-  "at": 1798854489973,
+  "at": 1798855015144,
   "evidence": {
    "reviewed": 0,
    "checkTerms": 6,
    "checkLocation": 28,
    "checkChannel": 57,
-   "insufficient": 273,
+   "insufficient": 274,
    "unreadable": 30,
    "restricted": 1,
    "waiting": 0
@@ -23,14 +23,14 @@
    "found": 0,
    "unreadable": 65
   },
-  "lastAuto": 1798854489973,
-  "runs": 10,
+  "lastAuto": 1798855015144,
+  "runs": 11,
   "delivered": 0,
   "scheduled": true,
   "current": true,
   "total": 4944,
   "added": 61,
-  "priority": 395,
+  "priority": 396,
   "eligible": 1,
   "confirmed": 0,
   "all": {
@@ -43,8 +43,8 @@
    "identity": 44,
    "location": 818,
    "channel": 72,
-   "source": 6,
-   "manual": 747,
+   "source": 5,
+   "manual": 748,
    "verified": 0
   },
   "today": {
@@ -71,8 +71,8 @@
   },
   "calls": 0
  },
- "updated": "2027-01-02T01:48:52.924Z",
- "updated_gaza": "2027-01-02 03:48",
+ "updated": "2027-01-02T01:57:35.104Z",
+ "updated_gaza": "2027-01-02 03:57",
  "totals": {
   "sent": 2267,
   "auto": 939,
